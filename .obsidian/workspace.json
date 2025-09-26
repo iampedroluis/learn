@@ -1,0 +1,233 @@
+{
+  "main": {
+    "id": "1205a8b848bfb005",
+    "type": "split",
+    "children": [
+      {
+        "id": "d6ae9c3636fa699c",
+        "type": "tabs",
+        "dimension": 77.76845637583892,
+        "children": [
+          {
+            "id": "7c8efecdb6758b91",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Proyecto Odoo.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Proyecto Odoo"
+            }
+          },
+          {
+            "id": "23adab3cc7d411b5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "WSL 2.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "WSL 2"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "1613cd2f90838a7d",
+        "type": "tabs",
+        "dimension": 22.231543624161073,
+        "children": [
+          {
+            "id": "6e719f3728ff5494",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista gráfica"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dc6213a448dc075a",
+    "type": "split",
+    "children": [
+      {
+        "id": "29af9cb2d7502a58",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3e033d028a94966a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "0ddd34dcf347b8d4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "9ca555042f3023df",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9b9cedce2811f106",
+    "type": "split",
+    "children": [
+      {
+        "id": "966bd778d198ccb0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6df25f576490bf13",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "WSL 2.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de WSL 2"
+            }
+          },
+          {
+            "id": "eb53348f05936c41",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Docker.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Docker"
+            }
+          },
+          {
+            "id": "0d2301ede4357677",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "1ffd44a1d8a50b1a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Docker.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Docker"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Crear nueva base": false,
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "23adab3cc7d411b5",
+  "lastOpenFiles": [
+    "Odoo.md",
+    "Docker.md",
+    "WSL 2.md",
+    "CODIGO.md",
+    "Proyecto Odoo.md",
+    "turnos.md",
+    "treelan.md",
+    "Dockerfile.md",
+    "Dockerfile 1.md",
+    "Dockerfile 1",
+    "Dockerfile",
+    "Utilities/Pasted image 20250528153234.png",
+    "Utilities/Pasted image 20250528152928.png",
+    "Utilities/Pasted image 20250528164407.png",
+    "docker-compose.yml",
+    "odoo.conf",
+    "Utilities/Pasted image 20250528152544.png",
+    "Pasted image 20250528152522.png",
+    "Sin nombre",
+    "Utilities/97_Docker_logo_logos-512.webp",
+    "Utilities/ubuntu-logo-vector.svg",
+    "Utilities",
+    "Utilities/Pasted image 20250528115831.png",
+    "Utilities/Pasted image 20250528115759.png",
+    "Utilities/Pasted image 20250528115450.png",
+    "desktop.ini"
+  ]
+}

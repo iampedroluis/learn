@@ -1,0 +1,54 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:15-bullseye
+    restart: always
+    container_name: odoo18-db
+    environment:
+      POSTGRES_USER: odoo
+      POSTGRES_PASSWORD: odoo
+      POSTGRES_DB: postgres
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  odoo-18:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: odoo18
+    depends_on:
+      - db
+    tty: true
+    stdin_open: true
+    volumes:
+      - ./odoo:/home/bo/odoo
+      - ./config-odoo:/etc/odoo
+      - ./dev-addons:/home/bo/extra-addons
+      - ./log:/var/log/odoo
+    ports:
+      - "8069:8069"
+      - "5678:5678"
+    environment:
+      AUTOINSTALL: "YES"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  pgadmin:
+    image: dpage/pgadmin4
+    container_name: odoo18-pgadmin
+    depends_on:
+      - db
+    environment:  
+      PGADMIN_DEFAULT_EMAIL: admin@admin.com
+      PGADMIN_DEFAULT_PASSWORD: admin
+    ports:
+      - "5050:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+
+volumes:
+  db_data:
+  pgadmin_data:
